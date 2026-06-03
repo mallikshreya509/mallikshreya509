@@ -2,7 +2,7 @@
 <h1 align="center">Hi there, I'm Shreya Mallik 👋</h1>
 <p align="center">
   <b>Backend Engineer · Performance Analyst · DSA Enthusiast</b><br/>
-  <i>Building reliable systems, one API at a time.</i>
+  <i>Building reliable and scalable systems, one API at a time.</i>
 </p>
 <p align="center">
   <a href="mailto:mallik.shreya01@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
