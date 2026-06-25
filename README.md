@@ -19,6 +19,7 @@
 - 🏆 Ranked in the **Top 10** at university for three consecutive years (CGPA: 9.40)
 - 💡 Currently exploring: **System Design** and **Cloud technologies**
 ---
+
  
 ## 🛠️ Tech Stack
  
