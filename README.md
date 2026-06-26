@@ -20,7 +20,6 @@
 - 💡 Currently exploring: **System Design** and **Cloud technologies**
 ---
 
- 
 ## 🛠️ Tech Stack
  
 ### Languages
